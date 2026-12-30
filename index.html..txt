@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextGen Games</title>
+<style>
+body {
+  margin: 0;
+  background: #101827;
+  color: white;
+  font-family: Aerial, sans-serif;
+  text-align: center;
+}
+header {
+   padding: 25px;
+   background: #172b49;
+}
+h1 { color: #48a9ff; }
+main { padding: 35px 15px; }
+.game
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #20334d;
+  border-radius: 15px;
+}
+img {
+  width: 1000%;
+  border-radius: 10px;
+}
+a {
+  display: inline-block;
+  padding: 13px 25px;
+  marginn-top: #087df5;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+footer { padding: 25px; colour: #aaa; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NEXTGEN GAMES</h1>
+  <p>Play Amazing Browser Games</p>
+<header>
+
+<main>
+  <div class="games">
+  <h2> Car Racing</h2>
+  <p>Start your enogine and enjoy the race!</p>
+  <a href="CarRacing/index.html">PLAYNOW</a>
+  </div>
+  <?main>
+
+  <footer>
+      2026 NextGen Games
+  </footer>
+  </body>
+  </html>
